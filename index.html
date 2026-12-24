@@ -1,3 +1,409 @@
-This is Sample File of My Project Contains Main Page 
-I am Anshul Wagh
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jenkins Installation Guide | DevOps</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #111827;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #f97316;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #fb923c;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #111827, #334155);
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #fb923c;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: auto;
+            color: #cbd5e1;
+            font-size: 17px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 28px;
+            background: #f97316;
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #ea580c;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 30px;
+            color: #111827;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            border-top: 4px solid #f97316;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #ea580c;
+        }
+
+        .step {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+        }
+
+        .step h3 {
+            color: #ea580c;
+            margin-bottom: 12px;
+        }
+
+        .step p {
+            margin-bottom: 12px;
+        }
+
+        pre {
+            background: #111827;
+            color: #4ade80;
+            padding: 18px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        .info {
+            background: #fff7ed;
+            border-left: 5px solid #f97316;
+            padding: 18px;
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+
+        .success {
+            background: #ecfdf5;
+            border-left: 5px solid #10b981;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 25px;
+        }
+
+        footer {
+            background: #111827;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 30px 15px;
+            margin-top: 60px;
+        }
+
+        footer strong {
+            color: #fb923c;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">Jenkins.dev</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#installation">Installation</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Welcome to <span>Jenkins</span></h1>
+
+        <p>
+            Automate your software development lifecycle with Jenkins.
+            Build, test and deploy applications faster using Continuous
+            Integration and Continuous Delivery.
+        </p>
+
+        <a href="#installation" class="btn">
+            Start Installation
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="container" id="about">
+
+        <h2 class="section-title">What is Jenkins?</h2>
+
+        <div class="card">
+            <p>
+                Jenkins is an open-source automation server used by
+                developers and DevOps engineers to automate software
+                building, testing and deployment processes.
+            </p>
+
+            <p>
+                Jenkins supports thousands of plugins and integrates
+                with Git, GitHub, Docker, Maven, Kubernetes and many
+                other DevOps tools.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Features -->
+    <section class="container" id="features">
+
+        <h2 class="section-title">Jenkins Features</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>CI/CD Automation</h3>
+                <p>Automate application builds, tests and deployments.</p>
+            </div>
+
+            <div class="card">
+                <h3>Easy Integration</h3>
+                <p>Integrate with GitHub, Docker, Maven and Kubernetes.</p>
+            </div>
+
+            <div class="card">
+                <h3>Plugin Support</h3>
+                <p>Extend Jenkins functionality using thousands of plugins.</p>
+            </div>
+
+            <div class="card">
+                <h3>Open Source</h3>
+                <p>Free and open-source automation platform.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Installation -->
+    <section class="container" id="installation">
+
+        <h2 class="section-title">Jenkins Installation on Ubuntu</h2>
+
+        <div class="step">
+            <h3>Step 1: Update System</h3>
+            <p>Update your Ubuntu packages.</p>
+
+            <pre>sudo apt update
+sudo apt upgrade -y</pre>
+        </div>
+
+        <div class="step">
+            <h3>Step 2: Install Java 21</h3>
+            <p>Install Java, which is required to run Jenkins.</p>
+
+            <pre>sudo apt install fontconfig openjdk-21-jre -y
+
+java -version</pre>
+        </div>
+
+        <div class="step">
+            <h3>Step 3: Add Jenkins Repository</h3>
+
+            <pre>sudo mkdir -p /etc/apt/keyrings
+
+sudo wget -O /etc/apt/keyrings/jenkins-keyring.asc \
+https://pkg.jenkins.io/debian-stable/jenkins.io-2026.key</pre>
+        </div>
+
+        <div class="step">
+            <h3>Step 4: Configure Repository</h3>
+
+            <pre>echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc] \
+https://pkg.jenkins.io/debian-stable binary/" \
+| sudo tee /etc/apt/sources.list.d/jenkins.list > /dev/null</pre>
+        </div>
+
+        <div class="step">
+            <h3>Step 5: Install Jenkins</h3>
+
+            <pre>sudo apt update
+sudo apt install jenkins -y</pre>
+        </div>
+
+        <div class="step">
+            <h3>Step 6: Start Jenkins Service</h3>
+
+            <pre>sudo systemctl start jenkins
+sudo systemctl enable jenkins
+sudo systemctl status jenkins</pre>
+        </div>
+
+        <div class="step">
+            <h3>Step 7: Access Jenkins</h3>
+
+            <p>Open your browser and enter the following URL:</p>
+
+            <pre>http://localhost:8080</pre>
+        </div>
+
+        <div class="step">
+            <h3>Step 8: Unlock Jenkins</h3>
+
+            <p>Get your initial administrator password.</p>
+
+            <pre>sudo cat /var/lib/jenkins/secrets/initialAdminPassword</pre>
+
+            <p>
+                Copy the password, paste it into the Jenkins setup
+                page and install the suggested plugins.
+            </p>
+        </div>
+
+        <div class="success">
+            <h3>Installation Completed!</h3>
+
+            <p>
+                Congratulations! Jenkins is installed successfully.
+                You can now create your first Jenkins pipeline.
+            </p>
+        </div>
+
+        <div class="info">
+            <strong>Note:</strong>
+            Make sure port 8080 is accessible if you want to access
+            Jenkins from another machine. Restrict access to trusted
+            networks and configure authentication.
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section class="container" id="contact">
+
+        <h2 class="section-title">Useful Resources</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Official Jenkins</h3>
+                <p>Visit the official Jenkins website.</p>
+                <a href="https://www.jenkins.io/"
+                   target="_blank">Visit Jenkins →</a>
+            </div>
+
+            <div class="card">
+                <h3>Documentation</h3>
+                <p>Learn Jenkins installation and configuration.</p>
+                <a href="https://www.jenkins.io/doc/"
+                   target="_blank">Read Documentation →</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 <strong>Jenkins.dev</strong> | DevOps Learning Platform</p>
+        <p>Learn • Build • Test • Deploy</p>
+    </footer>
+
+</body>
+</html>
 
